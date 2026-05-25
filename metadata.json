@@ -1,0 +1,6 @@
+{
+  "name": "Bal Shiksha",
+  "description": "An interactive kids educational game featuring mathematics, English alphabets with pronunciation, and shape matching puzzles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
